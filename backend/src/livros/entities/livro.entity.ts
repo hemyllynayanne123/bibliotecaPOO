@@ -1,1 +1,15 @@
-export class Livro {}
+export class Livro {
+    //Atributos
+    id:number;
+    titulo:string;
+    autor:string;
+    qtd_pagina:number;
+    disponivel:boolean;
+    //metodos
+    //construtor
+    constructor(){
+        this.disponivel=true;
+    }
+  
+
+}

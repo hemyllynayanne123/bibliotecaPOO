@@ -2,5 +2,5 @@
 # npx npm i -g @nestjs/cli
 # npx nest new backend 
 # cd .\backend\
-# npx generate resource livros
+# npx nest generate resource livros
 # 
